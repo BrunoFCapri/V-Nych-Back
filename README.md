@@ -1,4 +1,5 @@
 # V-NYCH 🪲
+Aviso el proyecto sigue en desarrollo pero en forgejo autoalojado y ya se cumplieron todos los objetivos del proyecto con formato de archivo propio y todos sus clientes; mas adelante cuando tenga completada las nuevas funciones como la nueva versión de task v2 y notificaciones del calendar subiré avances. En varios proyectos estoy avanzando subiendo el código solo en forgejo por el tema de las baterías de test y despliegue al tener todo auto-alojado se me hace mas ágil, disculpe si alguno sigue algunos de mis proyectos y piensa que están olvidados al no ver actualizaciones 
 
 Una infraestructura de productividad integral, multiplataforma y de alto rendimiento desarrollada desde cero. V-NYCH toma su identidad del manuscrito de Voynich y reemplaza la dependencia de servicios de terceros (Google Calendar, Notion, Google Tasks) mediante una arquitectura de microservicios soberana, diseñada para la eficiencia extrema en hardware local (**Raspberry Pi 5 / CapiOS**).
 
